@@ -1,0 +1,3 @@
+[submodule "my-game"]
+	path = my-game
+	url = https://github.com/Donchitos/Claude-Code-Game-Studios.git
